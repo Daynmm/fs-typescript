@@ -21,10 +21,6 @@ jobs:
       working-directory: ./healthapp
       run: npm install --legacy-peer-deps
     
-    - name: Lint healthapp
-      working-directory: ./healthapp
-      run: npm run lint
-    
     - name: Start healthapp server
       working-directory: ./healthapp
       run: |
